@@ -26,6 +26,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: '们 is only for people. Do not add it after a number: say 三个学生, not 三个学生们. And use 们 only with pronouns and groups of people, never with objects.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Use 你好 for one person and 你们好 for a group. Do not say 你们好 to a single person.' },
           {
             type: 'taglish',
             body: 'Parang "kami / tayo / kayo / sila" sa Tagalog, pero mas simple: laging dagdag lang ng 们 sa dulo. Walang "kami" vs "tayo" na pagkakaiba sa 我们; ang context na ang bahala.',
@@ -165,6 +166,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'This is a classic mistake. Do not put 也 or 都 at the end like English "too". They always go right before the verb: 我也去, never 我去也.',
           },
+          { type: 'tip', label: 'Common mistake', body: '也 means "also" and 都 means "all". 我也喜欢 is "I like it too", but 我都喜欢 is "I like them all".' },
           {
             type: 'taglish',
             body: 'Sa Tagalog, "din" ay nasa dulo ("Ako rin"). Sa Mandarin, kabaligtaran: ang 也 ay nasa harap ng verb. 我也喜欢 = "Ako rin ay gusto".',
@@ -284,6 +286,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: '能 and 可以 overlap when asking permission, so both work in 我能坐这里吗 and 我可以坐这里吗. But 可以 sounds a little more polite, so use it with strangers.',
           },
+          { type: 'tip', label: 'Common mistake', body: '会 is a learned skill, as in 我会说中文. 能 is ability or possibility, as in 我能去. Do not swap them for "can".' },
           {
             type: 'tip',
             label: 'Common mistake',
@@ -399,6 +402,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Time words go before the verb: 我周末看电影, not 我看电影周末. Use 周末 in a sentence out loud a few times. It becomes automatic quickly.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Use 不 for a dislike or a habit: 我不喜欢. Use 没 for something that did not happen: 我没去.' },
           {
             type: 'taglish',
             body: 'Pareho ng ating "mahilig ako sa ...": 我喜欢看电影 = "Mahilig akong manood ng sine". At ang oras (周末) ay nasa unahan ng verb, parang "Sa weekend, nanonood ako".',
@@ -507,6 +511,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'The pattern "big to small" works everywhere in Chinese: date, address (country, city, street) and even names (family name first). Once you spot it, many things click into place.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'In speech, 号 is the usual word for the day of the month: 三月五号. 日 is for formal writing.' },
           {
             type: 'remember',
             body: 'Think "zoom in": start with the whole year, zoom to the month, then to the day. Say it in that order a few times with your own birthday.',
@@ -638,6 +643,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'The same 坐 means both "sit" and "take (a vehicle)". The pattern is 坐 + vehicle + 去 + place, in that order: 我坐地铁去机场. You are "sitting in" the vehicle on the way.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Use 开 for driving a car: 开车. 骑 is for bikes and motorbikes: 骑自行车.' },
           {
             type: 'taglish',
             body: 'Parang "sasakay ako ng MRT papunta sa airport": 我坐地铁去机场. Pareho ang daloy ng isip: sasakyan muna, tapos ang pupuntahan.',
@@ -748,6 +754,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'To describe a noun with a color, add 的: 红色的苹果. To ask for another color in a shop, use 有 + color + 的 + 吗: 有白色的吗？ This one phrase is very useful.',
           },
+          { type: 'tip', label: 'Common mistake', body: '颜色 is the general word for colour. 红色 is the colour red. Do not use 颜色 for a single colour name.' },
           {
             type: 'taglish',
             body: 'Madaling shopping phrase ito: 有白色的吗? = "May puti ba?". Pwede mong palitan ang 白色 ng ibang kulay, at pwede ring ituro ang item sa halip na sabihin ang pangalan.',
@@ -833,6 +840,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'The pattern for pain is body part + 疼: 头疼, 肚子疼. Say the part, then 疼. It works for any body part you learn later.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Put the body part first, then 疼: 我头疼, not 我疼头.' },
           {
             type: 'taglish',
             body: 'Parang "masakit ang ulo ko": 我头疼 ay literal na "ako ulo masakit". Kapag nasabi mo ang parte ng katawan at ang 疼, naiintindihan ka na agad, kahit simple lang ang grammar.',
@@ -974,6 +982,7 @@ export const PART4_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'For staff, always use 您 for guests. For a guest, 请问 before any question makes you sound polite. And remember 了 in 订了: it marks that the booking is already done.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Use 了 once a booking is done: 我订了房间 (I booked a room), not 我订房间.' },
           {
             type: 'taglish',
             body: 'Para sa mga nagtatrabaho sa hotel: matuto ng buong pangungusap bilang isang block, tulad ng 请给我您的护照 at 您住几天. Mas mabilis ito kaysa isa-isang salita, at mas magalang pakinggan.',

@@ -32,6 +32,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'When you meet a new character, name the radical first. It narrows the meaning before you even look up the word, and it is a big help for remembering.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'A radical gives a topic clue, not the full meaning. 河 (river) has the water radical 氵, and so does 清 (clear), but they mean different things.' },
         ],
       },
       {
@@ -174,6 +175,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: '买 (mǎi, buy) and 卖 (mài, sell) differ only by tone. Learners mix them up constantly, so drill them as a pair: 买 low and dipping, 卖 sharp falling.',
           },
+          { type: 'tip', label: 'Common mistake', body: '买 (buy) and 卖 (sell) differ only by tone. Check the context before you guess: 我买 means I buy, 我卖 means I sell.' },
           {
             type: 'remember',
             body: '卖 looks like 买 with an extra 十 on top. Picture putting something on top of the shelf to sell it. 买 is the version without the extra piece: you take it.',
@@ -271,6 +273,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Do not translate 很 as "very" every time. In a plain statement like 我很好, 很 is just filling the slot, and it sounds odd to leave it out. Use 非常 (fēicháng) when you really mean "very".',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not put 是 before an adjective. Say 他很高, not 他是高.' },
           {
             type: 'tip',
             label: 'Common mistake',
@@ -397,6 +400,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'For "where are you eating?", the place goes before the verb: 你在哪里吃饭？ Never at the end. Chinese puts place and time before the action, always.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not put 在 after the verb for where. Say 我在家吃饭, not 我吃饭在家.' },
           {
             type: 'tip',
             label: 'Common mistake',
@@ -494,6 +498,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Do not use 了 just because the sentence is in the past. Habits do not need it, and a negative past uses 没: 我昨天没吃饭, not 我昨天不吃饭了. Keep 了 for "this happened" or "things changed".',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not add 了 to ordinary statements like 我喜欢. Use 了 only when something happened or changed, such as 我吃了饭.' },
           {
             type: 'remember',
             body: 'Think of 了 as a tiny "check mark" ✓ at the end: it says "done, completed, updated". If there is no check mark idea in your sentence, you probably do not need 了.',
@@ -621,6 +626,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: '真的吗？ (zhēn de ma, "really?") is a short, useful reaction. Using it keeps a conversation going and tells the other person you are listening.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 是天气好 for "the weather is good". Say 天气很好 or 今天天气很好.' },
         ],
       },
       {
@@ -701,6 +707,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Always start with 请问 (excuse me, may I ask) when asking a stranger: 请问，洗手间在哪里？ It costs one extra word and gets a friendlier answer.',
           },
+          { type: 'tip', label: 'Common mistake', body: '去哪里 means "where are you going", not "where is it". For "where is X", say X在哪里.' },
         ],
       },
       {
@@ -811,6 +818,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: '你做什么工作？ literally asks "you do what work?". It is the natural way to ask someone\'s job, and a very polite question to ask in China. Say it with a smile.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 我是工作 for "my job is". Say 我的工作是老师 (my job is teacher), or 我是老师 for "I am a teacher".' },
         ],
       },
       {
@@ -902,6 +910,7 @@ export const PART3_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Start almost every instruction with 请 and use 您 for guests, not 你. Together they signal respect, and it is exactly what customers expect from service staff.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 等 alone to a guest for "please wait". Say 请稍等, with 请 first.' },
           {
             type: 'taglish',
             body: 'Parang "po" at "opo" sa Tagalog: ang 您 at 请 ang nagbibigay ng paggalang. Para sa guests, laging 您, hindi 你.',
