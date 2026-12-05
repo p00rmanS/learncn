@@ -35,6 +35,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Do not use 很 with 比. Say 我比你高, never 我比你很高. For "a little" or "a lot", add the amount after the adjective: 高一点 or 高很多.',
           },
+          { type: 'tip', label: 'Common mistake', body: '比较 means "fairly" or "quite", as in 我比较忙 (I am quite busy). It does not compare two things. Use 比 for comparing.' },
           {
             type: 'tip',
             label: 'Common mistake',
@@ -171,6 +172,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: '了 says an action finished (我吃了, "I ate"). 过 says you have that experience at some point in life (我吃过, "I have eaten it before"). If you could add "ever" in English, use 过.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not use 过 for something that happened last week. For a specific, finished event, use 了: 我昨天吃了火锅.' },
           {
             type: 'tip',
             label: 'Common mistake',
@@ -255,6 +257,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Unlike English, Chinese often uses both halves: 因为…所以…. You can drop one, especially in speech, but using both is always correct and clear. Same with 如果…就….',
           },
+          { type: 'tip', label: 'Common mistake', body: '因为 must be followed by a full clause. Do not say 我因为 alone. Say 我不去是因为我忙.' },
           {
             type: 'tip',
             label: 'Common mistake',
@@ -360,6 +363,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'All these words go before the verb, right after the subject. 我已经吃了, 我刚到, 我正在吃. Same rule as 也 and 都.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not put 已经 after the verb. Say 我已经吃了, not 我吃已经了.' },
           {
             type: 'tip',
             label: 'Common mistake',
@@ -485,6 +489,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: '大一点的 means "a slightly bigger one". 的 stands for the noun you left out, so you can ask 有大一点的吗？ without repeating "clothes". Swap 大 for 小, 长 (long) or 短 (short).',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Ask 有大一点的吗？ with 有 at the start. Do not drop 有 and say 大一点的吗.' },
           {
             type: 'taglish',
             body: 'Ito ang "may mas malaki ba?" mo: 有大一点的吗? Hindi mo kailangang sabihin ang pangalan ng damit. Ituro mo lang at gamitin ang 大一点 o 小一点.',
@@ -586,6 +591,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Show the address on your phone and say 去这个地址. Drivers in mainland China are politely called 师傅 (shīfu). In ride-hailing apps like Didi (滴滴), the address is already set, so you only need to greet and confirm.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'To ask the driver to stop, say 请在这里停. Do not say 停这里 without 请.' },
         ],
       },
       {
@@ -693,6 +699,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Order: subject + frequency + time + action. 我每天七点起床 ("I every day at seven get up"). Time and frequency always come before the verb.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Put the frequency before the time: 每天七点, not 七点每天.' },
           {
             type: 'remember',
             body: '上 is "go up/into" and 下 is "go down/out". 上班 is "go into work" and 下班 is "go out of work". The same 上/下 appears in 上课 (start class) and 下课 (end class).',
@@ -805,6 +812,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'For a list of people in Chinese, use the short pause mark 、 between items, not a comma: 爸爸、妈妈、哥哥和我. Say 和 only before the last item.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Use 和 only before the last item: 爸爸、妈妈和我. Do not put 和 between every item.' },
           {
             type: 'dialogue',
             title: 'Family talk',
@@ -893,6 +901,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Put 住在 before the place: 我住在马尼拉. For more than one language, list them with 、 and end with 和: 英语、他加禄语和一点中文.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 我从菲律宾 alone for "I am from the Philippines". Say 我是菲律宾人 or 我来自菲律宾.' },
           {
             type: 'taglish',
             body: 'Para sa mga Pilipino: 菲律宾人 ang Filipino, at 他加禄语 ang Tagalog. Pwede mo ring sabihin ang 菲律宾语 para sa "Filipino" na wika, pero mas tiyak ang 他加禄语 para sa Tagalog.',
@@ -991,6 +1000,7 @@ export const PART6_LESSONS: Lesson[] = [
             type: 'pro',
             body: '还是 means "or" in questions where someone must choose: 大杯还是小杯？ For statements, "or" is 或者. Reply by repeating the choice: 大杯.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'For no sugar, say 不加糖. Do not say 没糖 for "without sugar".' },
           {
             type: 'taglish',
             body: 'Parang order sa milk tea shop dito: "less sugar, no ice". 少糖 ay "less sugar" at 去冰 ay "no ice". Pwede mo ring sabihin ang 正常糖 (zhèngcháng táng) para sa "regular sugar".',
