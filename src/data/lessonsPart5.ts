@@ -39,6 +39,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Use a rising or surprised tone on 是吗 and 真的吗 and a flat, agreeing tone on 对啊 and 没错. The same words with different feeling sound completely different, just like in English "Really?" versus "Really.".',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not answer a yes-or-no question with 是吗. 是吗 is a reaction ("really?"). To answer 你是学生吗？, say 是.' },
           {
             type: 'table',
             head: ['They say', 'You can reply', 'Feeling'],
@@ -165,6 +166,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Choose one or two fillers and use them on purpose, such as 那个 and 然后. Do not try all seven at once. A few well-placed fillers sound natural, but too many sound nervous.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not stack fillers in one sentence. One 那个 or 然后 at each pause is enough. Three or four in a row sound nervous.' },
           {
             type: 'remember',
             body: 'Pair each filler with an English sound you already make: 那个 = "um", 其实 = "actually", 然后 = "and then", 嗯 = "mm-hm". When you catch yourself saying the English filler, swap in the Chinese one.',
@@ -280,6 +282,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: '随便 can sound indifferent if you say it flat when someone is trying to be kind. Say 都行 or 我都可以 with a smile, and add 谢谢 when someone offers you a choice.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 随便 when the host asks what you want and you have a preference. It can sound like you do not care. Name a choice, or say 都行.' },
           {
             type: 'remember',
             body: '算了 = "calculate it as done", a way of saying "let it go". And 差不多 means "difference not much" (差 is difference, 不多 is not much). The literal meanings are memory aids.',
@@ -366,6 +369,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Honest answers are fine, but the polite default is 还行 or 挺好的. Save the long story for later. If someone says 最近怎么样 and you say 还行, they will usually ask a follow-up.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 再见 for a short break. For a quick goodbye use 回头见 or 一会儿见. Save 再见 for a longer goodbye.' },
           {
             type: 'remember',
             body: '好久不见 is a literal translation of "good long (time) not see". Say it as a chunk, and picture a big hug as you say it.',
@@ -490,6 +494,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Use 不用了，谢谢 to politely refuse: a shop assistant, a free sample, a second helping. The 了 makes it softer than a flat 不用, and 谢谢 keeps it friendly.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not use 对不起 for a small bump. 不好意思 or 抱歉 fits a minor slip. Save 对不起 for a bigger mistake.' },
           {
             type: 'remember',
             body: '麻烦 means "troublesome". 麻烦你了 literally says "you have been troubled", a polite way of thanking someone who did you a favour. The pair of 不好意思 and 麻烦你了 covers most polite situations.',
@@ -595,6 +600,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Accept compliments with 谢谢 and add 我还在学. It is warm, honest, and shows you are keen to learn. Saying 哪里哪里 is classic but old-fashioned, so 谢谢 is safer.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 恭喜 when someone shares sad news. 恭喜 is for good news. For condolences, use 节哀.' },
         ],
       },
       {
@@ -678,6 +684,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: '喂 is the phone hello. In dictionaries it is wèi, but you will often hear wéi. Both are fine. Answer a call with 喂，你好 and ask for someone with 我找 plus the name.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Read phone numbers digit by digit. In phone numbers, people often say 幺 (yāo) for 1 so it is not mixed up with 七 or 一.' },
         ],
       },
       {
@@ -793,6 +800,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: '点 (diǎn) has three jobs: o\'clock (三点), a little (一点), and "to order" (点菜). Same character, same sound, different meaning from context. Learn all three together.',
           },
+          { type: 'tip', label: 'Common mistake', body: '点菜 means to order food. Do not use 点 alone for eating, and do not say 点吃.' },
           {
             type: 'remember',
             body: '点 literally means a dot. You "dot" the dishes you want on the menu with your pen: 点菜. That is also why 点 means "a little bit" (a dot of something) and "o\'clock" (the dot on the clock). A memory aid.',
@@ -918,6 +926,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Spice levels on menus often read 微辣 (mild), 中辣 (medium) and 特辣 (extra hot). If you are unsure, order 微辣 or say 请不要太辣. Chinese spicy food can be much hotter than expected.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'For an allergy, say 我对花生过敏 (I am allergic to peanuts). Do not say 我不吃 for an allergy.' },
         ],
       },
       {
@@ -1042,6 +1051,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'In many restaurants you ask at the till or call the waiter with 服务员 (or 你好). 买单 is the everyday way to ask for the bill. 结账 is a little more formal.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not say 我要买 to ask for the bill. 买 means buy. Use the fixed phrase 买单 or 结账.' },
           {
             type: 'tip',
             label: 'Good to know',
@@ -1170,6 +1180,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Start every complaint with 不好意思 and end with 谢谢. It is not about being weak, it is about being polite so staff want to help. The same words, said calmly, get the fastest fix.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not tell staff 你错了. Say 不好意思，这个好像有点问题 instead. It is more polite and gets a faster fix.' },
           {
             type: 'remember',
             body: '还没 = "still not yet". Use 还没 + verb for something that has not happened: 还没来 (has not come), 还没吃 (have not eaten). Link it to 没, which you know from 没有.',
@@ -1274,6 +1285,7 @@ export const PART5_LESSONS: Lesson[] = [
             type: 'pro',
             body: 'Always use 您 for guests and finish with 请慢用 when the food arrives. These two touches are what guests in China notice as good service. 请 + short verb is the pattern for nearly every instruction.',
           },
+          { type: 'tip', label: 'Common mistake', body: 'Do not ask a guest 你要什么. Say 请问您要点什么？ with 您 for respect.' },
           {
             type: 'taglish',
             body: 'Para sa mga nagtatrabaho sa restaurant, hindi mo kailangan ng mahabang Mandarin. Matuto ng limang pangungusap na ito nang buo, at kaya mo nang mag-serve ng karamihan ng bisita.',
