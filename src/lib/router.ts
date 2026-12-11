@@ -4,6 +4,7 @@ export type Route =
   | { name: 'home' }
   | { name: 'learn' }
   | { name: 'lesson'; id: string }
+  | { name: 'path' }
   | { name: 'stories' }
   | { name: 'story'; id: string }
   | { name: 'progress' }
@@ -18,6 +19,7 @@ export function parseHash(hash: string): Route {
   switch (parts[0]) {
     case 'learn': return { name: 'learn' };
     case 'lesson': return parts[1] ? { name: 'lesson', id: parts[1] } : { name: 'learn' };
+    case 'path': return { name: 'path' };
     case 'stories': return { name: 'stories' };
     case 'story': return parts[1] ? { name: 'story', id: parts[1] } : { name: 'stories' };
     case 'progress': return { name: 'progress' };
@@ -47,6 +49,7 @@ export const href = {
   home: '#/',
   learn: '#/learn',
   lesson: (id: string) => `#/lesson/${id}`,
+  path: '#/path',
   stories: '#/stories',
   story: (id: string) => `#/story/${id}`,
   progress: '#/progress',

@@ -9,6 +9,7 @@ import StreakChip from './StreakChip';
 const NAV: { name: Route['name']; label: string; icon: IconName; to: string }[] = [
   { name: 'home', label: 'Home', icon: 'home', to: href.home },
   { name: 'learn', label: 'Learn', icon: 'learn', to: href.learn },
+  { name: 'path', label: 'Drama path', icon: 'learn', to: href.path },
   { name: 'stories', label: 'Stories', icon: 'stories', to: href.stories },
   { name: 'review', label: 'Review', icon: 'review', to: href.review },
   { name: 'progress', label: 'Progress', icon: 'chart', to: href.progress },
