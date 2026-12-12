@@ -116,3 +116,75 @@ export const DRAMA_PATH: PathWeek[] = [
     dramaTask: 'Watch one full episode with Chinese subtitles. Stop after each scene and say its main point.',
   },
 ];
+
+/**
+ * Hong Kong work prep. Mandarin-first, and built from the sentence structure up.
+ * Hong Kong workplaces mostly use Cantonese, and written Chinese there uses
+ * traditional characters. This path does not cover either yet.
+ */
+export const WORK_PATH: PathWeek[] = [
+  {
+    week: 1,
+    title: 'Sentence basics',
+    goal: 'Build a simple sentence: subject, then verb, then object. Use adjectives and ask questions.',
+    lessons: ['intro', 'adjectives', 'questions', 'qwords'],
+    stories: [],
+    dramaTask: 'Say three short sentences about your own day. Subject first, then the verb, then the object.',
+  },
+  {
+    week: 2,
+    title: 'Time, place and order',
+    goal: 'Put time and place in the right spot, before the verb: 我明天在公司工作.',
+    lessons: ['zai', 'time', 'routine', 'timing'],
+    stories: ['morning'],
+    dramaTask: 'Describe your schedule for tomorrow. Put the time and place before the verb every time.',
+  },
+  {
+    week: 3,
+    title: 'Past, change and experience',
+    goal: 'Say what happened, what changed, and what you have done before.',
+    lessons: ['le', 'experience', 'measure2', 'frequency'],
+    stories: [],
+    dramaTask: 'Tell someone what you did yesterday. Use 了 for what happened and 过 for past experience.',
+  },
+  {
+    week: 4,
+    title: 'Work basics',
+    goal: 'Name jobs, places at work and the words for work.',
+    lessons: ['jobs', 'workplace', 'office', 'learner-phrases'],
+    stories: [],
+    dramaTask: 'Introduce your job in three sentences: what you do, where, and with whom.',
+  },
+  {
+    week: 5,
+    title: 'Phone, booking and service',
+    goal: 'Handle calls, bookings and customer requests.',
+    lessons: ['phone', 'online', 'booking', 'service2'],
+    stories: ['lost-phone'],
+    dramaTask: 'Make a short phone call in Mandarin to book a table or a room. Write down the key phrases.',
+  },
+  {
+    week: 6,
+    title: 'Reasons and choices',
+    goal: 'Explain why something happened and offer or choose options.',
+    lessons: ['because', 'choices', 'timeclauses', 'gram-jieguo'],
+    stories: [],
+    dramaTask: 'Explain a delay with 因为…所以…. Then offer two options and ask which one the other person wants.',
+  },
+  {
+    week: 7,
+    title: 'Polite and professional phrases',
+    goal: 'Say what you can and must do, suggest, and interview for a role.',
+    lessons: ['interview', 'gram-modals', 'gram-buru', 'gram-buguo', 'gram-yiwei'],
+    stories: [],
+    dramaTask: 'Practise a short job interview: introduce yourself, say your strengths, and ask one question.',
+  },
+  {
+    week: 8,
+    title: 'Full practice',
+    goal: 'Use everything together in real situations, from greetings to ordinal numbers and durations.',
+    lessons: ['signs-everyday', 'gifts-celebrations', 'gram-ordinal', 'gram-duration'],
+    stories: ['birthday'],
+    dramaTask: 'Record yourself saying a self-introduction, a schedule and a short request. Listen back and fix one thing.',
+  },
+];
