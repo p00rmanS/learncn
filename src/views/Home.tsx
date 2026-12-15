@@ -95,13 +95,13 @@ export default function Home() {
   const track: Track = progress.settings.track;
   const kids = track === 'kids';
 
+  const game = useGame();
   if (!progress.settings.onboarded && Object.keys(progress.completed).length === 0) return <Welcome />;
 
   const lessons = lessonsFor(track);
   const next = nextLessonId ? getLesson(nextLessonId) : null;
   const completed = lessons.filter((l) => progress.completed[l.id]).length;
   const known = Object.keys(progress.deck).length;
-  const game = useGame();
   const name = progress.settings.name.trim();
   const firstDue = dueIds[0] ? WORD_BY_ID[dueIds[0]] : null;
   const nextNumber = next ? lessons.indexOf(next) + 1 : 0;
