@@ -13,6 +13,7 @@ const NAV: { name: Route['name']; label: string; icon: IconName; to: string }[] 
   { name: 'stories', label: 'Stories', icon: 'stories', to: href.stories },
   { name: 'review', label: 'Review', icon: 'review', to: href.review },
   { name: 'progress', label: 'Progress', icon: 'chart', to: href.progress },
+  { name: 'trace', label: 'Trace', icon: 'sound', to: href.trace },
   { name: 'sound', label: 'Sound Lab', icon: 'sound', to: href.sound },
   { name: 'words', label: 'Words', icon: 'words', to: href.words },
 ];

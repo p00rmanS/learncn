@@ -12,6 +12,7 @@ import Checkpoint from './views/Checkpoint';
 import ToastHost from './components/ToastHost';
 import Stories from './views/Stories';
 import Path from './views/Path';
+import Trace from './views/Trace';
 import StoryReader from './views/StoryReader';
 import SoundLab from './views/SoundLab';
 import Words from './views/Words';
@@ -34,6 +35,7 @@ function Routes() {
       {route.name === 'home' && <Home />}
       {route.name === 'learn' && <Learn />}
       {route.name === 'path' && <Path />}
+      {route.name === 'trace' && <Trace />}
       {route.name === 'stories' && <Stories />}
       {route.name === 'story' && <StoryReader key={route.id} storyId={route.id} />}
       {route.name === 'progress' && <Progress />}
