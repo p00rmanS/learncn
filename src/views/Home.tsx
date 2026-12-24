@@ -50,7 +50,7 @@ function Welcome() {
           <em className="font-bold not-italic text-accent">today?</em>
         </h1>
         <p className="mt-6 max-w-lg text-[18px] leading-relaxed text-muted">
-          Pick a path. You can switch any time in Learn or Settings, and your progress is kept for each.
+          Pick a path. You can switch any time in Learn or Settings. Your progress is saved on this device and is shared between paths.
         </p>
       </header>
 
