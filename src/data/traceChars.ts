@@ -14,7 +14,7 @@ export const TRACE_CHARS: TraceChar[] = [
   { hanzi: '一', pinyin: 'yī', english: 'one', tip: 'One horizontal stroke, from left to right.' },
   { hanzi: '二', pinyin: 'èr', english: 'two', tip: 'Two horizontal strokes. Draw the top one first, then the longer bottom one.' },
   { hanzi: '三', pinyin: 'sān', english: 'three', tip: 'Three horizontal strokes, top to bottom. Keep them evenly spaced.' },
-  { hanzi: '十', pinyin: 'shí', english: 'ten', tip: 'The horizontal stroke comes first, then the vertical one, crossing it in the middle.' },
+  { hanzi: '火', pinyin: 'huǒ', english: 'fire', tip: 'Two short dots first, then a left-falling stroke and a right-falling stroke that spread apart below them.' },
   { hanzi: '人', pinyin: 'rén', english: 'person', tip: 'A left-falling stroke first, then a right-falling stroke that starts partway down the first one.' },
   { hanzi: '口', pinyin: 'kǒu', english: 'mouth', tip: 'Draw the left side, the top, and the right side, then close the bottom last.' },
   { hanzi: '大', pinyin: 'dà', english: 'big', tip: 'Horizontal first, then a left-falling stroke, then a right-falling stroke.' },

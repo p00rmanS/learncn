@@ -8,6 +8,8 @@ import { STORIES } from '../src/data/stories';
 import { ALL_WORDS } from '../src/data/words';
 import { parseWord } from '../src/lib/pronounce';
 import type { Block } from '../src/data/types';
+import { TRACE_CHARS } from '../src/data/traceChars';
+import { findTraceLink } from '../src/lib/traceLinks';
 
 const issues: { level: 'error' | 'warn'; where: string; msg: string }[] = [];
 const err = (where: string, msg: string) => issues.push({ level: 'error', where, msg });
@@ -122,6 +124,21 @@ for (const s of STORIES) {
   });
   if (s.questions.length < 2) warn(sw, 'fewer than 2 questions');
 }
+
+/* ───────── Trace pad ───────── */
+const traceSeen = new Set<string>();
+for (const c of TRACE_CHARS) {
+  const tw = `trace ${c.hanzi}`;
+  if (traceSeen.has(c.hanzi)) err(tw, 'duplicate trace character');
+  traceSeen.add(c.hanzi);
+  if ([...c.hanzi].length !== 1 || !/[㐀-鿿]/.test(c.hanzi)) err(tw, 'trace entry must be exactly one hanzi');
+  if (!c.tip.trim()) err(tw, 'missing stroke rule');
+  if (!c.pinyin.trim() || !c.english.trim()) err(tw, 'missing pinyin or English');
+  const link = findTraceLink(c.hanzi);
+  if (!link) err(tw, 'no lesson word contains this character, so the trace page cannot link to one');
+  else if (!link.word.hanzi.includes(c.hanzi)) err(tw, 'linked word does not contain the character');
+}
+if (TRACE_CHARS.length < 5) warn('trace', 'fewer than 5 trace characters');
 
 /* ───────── Report ───────── */
 const errors = issues.filter((i) => i.level === 'error');

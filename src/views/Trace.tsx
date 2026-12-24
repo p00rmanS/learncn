@@ -1,5 +1,7 @@
-import { useCallback, useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { TRACE_CHARS } from '../data/traceChars';
+import { findTraceLink } from '../lib/traceLinks';
+import { href } from '../lib/router';
 import AudioButton from '../components/AudioButton';
 import Icon from '../components/Icon';
 
@@ -13,6 +15,7 @@ export default function Trace() {
   const [showGuide, setShowGuide] = useState(true);
   const [result, setResult] = useState<Result | null>(null);
   const char = TRACE_CHARS[index];
+  const link = useMemo(() => findTraceLink(char.hanzi), [char.hanzi]);
 
   const wrapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -237,6 +240,15 @@ export default function Trace() {
             <p className="text-[13px] font-semibold uppercase tracking-[0.12em] text-accent">Stroke rule</p>
             <p className="mt-1 text-[16px] leading-relaxed">{char.tip}</p>
           </div>
+
+          {link && (
+            <p className="text-[16px] text-muted">
+              Seen in a lesson: <span className="hanzi text-ink">{link.word.hanzi}</span> ({link.word.pinyin}, {link.word.english}).{' '}
+              <a href={href.lesson(link.lessonId)} className="font-medium text-accent underline-offset-4 hover:underline">
+                Open “{link.lessonTitle}”
+              </a>
+            </p>
+          )}
 
           <div className="card p-6" aria-live="polite">
             {result ? (
