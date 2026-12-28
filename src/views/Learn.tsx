@@ -21,8 +21,10 @@ export default function Learn() {
   const [open, setOpen] = useState<Record<string, boolean>>({});
   const isOpen = (id: string, hasNext: boolean) => (query.trim() ? true : open[id] ?? hasNext);
 
-  const q = query.trim().toLowerCase();
-  const matches = (title: string, subtitle: string) => !q || title.toLowerCase().includes(q) || subtitle.toLowerCase().includes(q);
+  // Ignore case, spaces and punctuation, so 'hotpot' finds 'Hot pot night'.
+  const squash = (text: string) => text.toLowerCase().replace(/[\s\-–’'.,!?]/g, '');
+  const q = squash(query.trim());
+  const matches = (title: string, subtitle: string) => !q || squash(title).includes(q) || squash(subtitle).includes(q);
 
   return (
     <div className="space-y-10">
