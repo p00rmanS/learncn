@@ -10,6 +10,37 @@ type Result = { covered: number; onLines: number };
 
 const GLYPH_FONT = (size: number) => `500 ${size * 0.8}px "Noto Serif SC", "Songti SC", STSong, serif`;
 
+/** Ink style for the learner's strokes. Width scales with the pad, so it looks the same on any screen. */
+function inkStyle(ctx: CanvasRenderingContext2D, s: number, canvas: HTMLCanvasElement) {
+  ctx.strokeStyle = getComputedStyle(canvas).color;
+  ctx.lineWidth = s * 0.05;
+  ctx.lineCap = 'round';
+  ctx.lineJoin = 'round';
+}
+
+/**
+ * Paint one stroke. With fromIndex, only the newest segments are painted, so a
+ * pen or finger move does not redraw the whole pad.
+ */
+function paintStroke(ctx: CanvasRenderingContext2D, stroke: Pt[], s: number, fromIndex = 0) {
+  if (stroke.length === 0) return;
+  const start = Math.max(0, fromIndex - 1);
+  ctx.beginPath();
+  ctx.moveTo(stroke[start].x * s, stroke[start].y * s);
+  for (let i = start + 1; i < stroke.length; i++) ctx.lineTo(stroke[i].x * s, stroke[i].y * s);
+  if (stroke.length === 1) ctx.lineTo(stroke[0].x * s + 0.01, stroke[0].y * s);
+  ctx.stroke();
+}
+
+/** Some browsers refuse capture for a pointer they did not start; drawing still works without it. */
+function capturePointer(el: HTMLCanvasElement, id: number) {
+  try {
+    el.setPointerCapture(id);
+  } catch {
+    /* no capture: the stroke still continues while the pointer stays on the pad */
+  }
+}
+
 export default function Trace() {
   const [index, setIndex] = useState(0);
   const [showGuide, setShowGuide] = useState(true);
@@ -21,7 +52,8 @@ export default function Trace() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   // Strokes are stored as fractions of the pad, so they survive a resize.
   const strokes = useRef<Pt[][]>([]);
-  const drawing = useRef(false);
+  // Only one pointer draws at a time, so a second finger or a palm cannot start a line.
+  const activeId = useRef<number | null>(null);
 
   const size = useCallback(() => {
     const c = canvasRef.current;
@@ -59,18 +91,8 @@ export default function Trace() {
       ctx.fillText(char.hanzi, s / 2, s / 2 + s * 0.02);
     }
 
-    ctx.strokeStyle = getComputedStyle(canvas).color;
-    ctx.lineWidth = s * 0.05;
-    ctx.lineCap = 'round';
-    ctx.lineJoin = 'round';
-    for (const stroke of strokes.current) {
-      if (stroke.length === 0) continue;
-      ctx.beginPath();
-      ctx.moveTo(stroke[0].x * s, stroke[0].y * s);
-      for (const p of stroke.slice(1)) ctx.lineTo(p.x * s, p.y * s);
-      if (stroke.length === 1) ctx.lineTo(stroke[0].x * s + 0.01, stroke[0].y * s);
-      ctx.stroke();
-    }
+    inkStyle(ctx, s, canvas);
+    for (const stroke of strokes.current) paintStroke(ctx, stroke, s);
   }, [char.hanzi, showGuide, size]);
 
   useEffect(() => {
@@ -80,26 +102,45 @@ export default function Trace() {
     return () => window.removeEventListener('resize', onResize);
   }, [draw]);
 
-  const point = (e: ReactPointerEvent<HTMLCanvasElement>): Pt => {
-    const rect = e.currentTarget.getBoundingClientRect();
-    return { x: (e.clientX - rect.left) / rect.width, y: (e.clientY - rect.top) / rect.height };
-  };
+  const toPoint = (x: number, y: number, rect: DOMRect): Pt => ({
+    x: (x - rect.left) / rect.width,
+    y: (y - rect.top) / rect.height,
+  });
 
   const onDown = (e: ReactPointerEvent<HTMLCanvasElement>) => {
-    e.currentTarget.setPointerCapture(e.pointerId);
-    drawing.current = true;
-    strokes.current.push([point(e)]);
+    if (activeId.current !== null) return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    const canvas = e.currentTarget;
+    const rect = canvas.getBoundingClientRect();
+    activeId.current = e.pointerId;
+    capturePointer(canvas, e.pointerId);
+    strokes.current.push([toPoint(e.clientX, e.clientY, rect)]);
     setResult(null);
     draw();
   };
+
   const onMove = (e: ReactPointerEvent<HTMLCanvasElement>) => {
-    if (!drawing.current) return;
+    if (activeId.current !== e.pointerId) return;
     const stroke = strokes.current[strokes.current.length - 1];
-    if (stroke) stroke.push(point(e));
-    draw();
+    if (!stroke) return;
+    const canvas = e.currentTarget;
+    const rect = canvas.getBoundingClientRect();
+    // Pen and fast finger moves arrive in batches; keep every point for a smooth line.
+    const native = e.nativeEvent as PointerEvent;
+    const samples = typeof native.getCoalescedEvents === 'function' ? native.getCoalescedEvents() : [];
+    const points = samples.length ? samples : [native];
+    const before = stroke.length;
+    for (const ev of points) stroke.push(toPoint(ev.clientX, ev.clientY, rect));
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    const dpr = window.devicePixelRatio || 1;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    inkStyle(ctx, rect.width, canvas);
+    paintStroke(ctx, stroke, rect.width, before);
   };
-  const onUp = () => {
-    drawing.current = false;
+
+  const endStroke = (e: ReactPointerEvent<HTMLCanvasElement>) => {
+    if (activeId.current === e.pointerId) activeId.current = null;
   };
 
   const clear = () => {
@@ -203,16 +244,17 @@ export default function Trace() {
 
       <div className="grid gap-8 lg:grid-cols-[minmax(0,420px)_1fr]">
         <div>
-          <div ref={wrapRef} className="card p-3">
+          <div ref={wrapRef} className="card mx-auto w-full max-w-[560px] select-none p-3">
             <canvas
               ref={canvasRef}
               aria-label={`Practice pad for ${char.hanzi}`}
-              className="block aspect-square w-full touch-none cursor-crosshair rounded-xl bg-paper text-ink"
+              className="block aspect-square w-full touch-none cursor-crosshair select-none rounded-xl bg-paper text-ink"
               onPointerDown={onDown}
               onPointerMove={onMove}
-              onPointerUp={onUp}
-              onPointerLeave={onUp}
-              onPointerCancel={onUp}
+              onPointerUp={endStroke}
+              onPointerCancel={endStroke}
+              onLostPointerCapture={endStroke}
+              onContextMenu={(e) => e.preventDefault()}
             />
           </div>
 
